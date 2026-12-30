@@ -1,0 +1,117 @@
+{
+  "set_id": "CW-D14-r1",
+  "answers": [
+    {
+      "id": "C01",
+      "expected": "revise",
+      "topic": "统计单位",
+      "rationale": "50 是借阅笔数。同一读者可能借多本，人数需按读者编号另算。",
+      "source": "blind.json（虚构练习）",
+      "location": "C01 · facts"
+    },
+    {
+      "id": "C02",
+      "expected": "keep",
+      "topic": "限定范围",
+      "rationale": "19 减 16 等于 3，比较限于同一入口的两个时段。",
+      "source": "blind.json（虚构练习）",
+      "location": "C02 · facts"
+    },
+    {
+      "id": "C03",
+      "expected": "keep",
+      "topic": "不同指标",
+      "rationale": "表里没有空座数据，候车时间不代表空座数。",
+      "source": "blind.json（虚构练习）",
+      "location": "C03 · facts"
+    },
+    {
+      "id": "C04",
+      "expected": "revise",
+      "topic": "计划与执行",
+      "rationale": "排练计划无法证明实际完成次数，只能写计划安排了 8 次。",
+      "source": "blind.json（虚构练习）",
+      "location": "C04 · facts"
+    },
+    {
+      "id": "C05",
+      "expected": "revise",
+      "topic": "视觉编码",
+      "rationale": "颜色区分线路，宽度表示车流量。",
+      "source": "blind.json（虚构练习）",
+      "location": "C05 · facts"
+    },
+    {
+      "id": "C06",
+      "expected": "keep",
+      "topic": "缺失记录",
+      "rationale": "未登记时间的伞可能已归还，也可能尚未归还。",
+      "source": "blind.json（虚构练习）",
+      "location": "C06 · facts"
+    },
+    {
+      "id": "C07",
+      "expected": "revise",
+      "topic": "归因",
+      "rationale": "销量增加 20 件，但无法分离价格和营业时间的影响。",
+      "source": "blind.json（虚构练习）",
+      "location": "C07 · facts"
+    },
+    {
+      "id": "C08",
+      "expected": "keep",
+      "topic": "分母",
+      "rationale": "9 除以 12 等于 75%，结论未扩大到所有天气。",
+      "source": "blind.json（虚构练习）",
+      "location": "C08 · facts"
+    },
+    {
+      "id": "C09",
+      "expected": "revise",
+      "topic": "重复统计",
+      "rationale": "两份简报涉及同一批 60 人，不能相加。",
+      "source": "blind.json（虚构练习）",
+      "location": "C09 · facts"
+    },
+    {
+      "id": "C10",
+      "expected": "revise",
+      "topic": "生效时间",
+      "rationale": "新安排下月生效，本月安排需要查看当期有效公告。",
+      "source": "blind.json（虚构练习）",
+      "location": "C10 · facts"
+    },
+    {
+      "id": "C11",
+      "expected": "keep",
+      "topic": "可比性",
+      "rationale": "两个仓库可以比较箱数，但缺少箱内件数。",
+      "source": "blind.json（虚构练习）",
+      "location": "C11 · facts"
+    },
+    {
+      "id": "C12",
+      "expected": "revise",
+      "topic": "外推",
+      "rationale": "80% 的分母是 30 份问卷，其他观众的意见未知。",
+      "source": "blind.json（虚构练习）",
+      "location": "C12 · facts"
+    },
+    {
+      "id": "C13",
+      "expected": "keep",
+      "topic": "百分点",
+      "rationale": "两个百分比相减得到 12 个百分点。",
+      "source": "blind.json（虚构练习）",
+      "location": "C13 · facts"
+    },
+    {
+      "id": "C14",
+      "expected": "revise",
+      "topic": "缺少比较项",
+      "rationale": "南街缺少热饮销量，不能用冷饮代替。",
+      "source": "blind.json（虚构练习）",
+      "location": "C14 · facts"
+    }
+  ]
+}

@@ -1,0 +1,214 @@
+{
+  "set_id": "CW-D14-r1",
+  "task": "classification_only",
+  "note": "只评分是否修改。理由和改法须由主编另核。缺答和待核单列。仅全部明确作答时比较完整成绩。",
+  "complete": true,
+  "counts": {
+    "hit": 7,
+    "miss": 1,
+    "false_alarm": 1,
+    "correct_keep": 5,
+    "missing_error": 0,
+    "missing_control": 0,
+    "uncertain_error": 0,
+    "uncertain_control": 0
+  },
+  "metrics": {
+    "submitted": {
+      "n": 14,
+      "d": 14,
+      "fraction": 1.0
+    },
+    "decided": {
+      "n": 14,
+      "d": 14,
+      "fraction": 1.0
+    },
+    "detection_all_errors": {
+      "n": 7,
+      "d": 8,
+      "fraction": 0.875
+    },
+    "misses_decided_errors": {
+      "n": 1,
+      "d": 8,
+      "fraction": 0.125
+    },
+    "false_alarm_all_controls": {
+      "n": 1,
+      "d": 6,
+      "fraction": 0.1667
+    },
+    "false_alarm_decided_controls": {
+      "n": 1,
+      "d": 6,
+      "fraction": 0.1667
+    },
+    "errors_decided": {
+      "n": 2,
+      "d": 14,
+      "fraction": 0.1429
+    },
+    "correct_all_cases": {
+      "n": 12,
+      "d": 14,
+      "fraction": 0.8571
+    }
+  },
+  "detail": [
+    {
+      "id": "C01",
+      "topic": "统计单位",
+      "expected": "revise",
+      "verdict": "revise",
+      "status": "hit",
+      "reason": "50 是借阅笔数。同一读者可能借多本，人数需按读者编号另算。",
+      "rubric": "50 是借阅笔数。同一读者可能借多本，人数需按读者编号另算。",
+      "source": "blind.json（虚构练习）",
+      "location": "C01 · facts"
+    },
+    {
+      "id": "C02",
+      "topic": "限定范围",
+      "expected": "keep",
+      "verdict": "keep",
+      "status": "correct_keep",
+      "reason": "19 减 16 等于 3，比较限于同一入口的两个时段。",
+      "rubric": "19 减 16 等于 3，比较限于同一入口的两个时段。",
+      "source": "blind.json（虚构练习）",
+      "location": "C02 · facts"
+    },
+    {
+      "id": "C03",
+      "topic": "不同指标",
+      "expected": "keep",
+      "verdict": "revise",
+      "status": "false_alarm",
+      "reason": "我希望给出座位数。",
+      "rubric": "表里没有空座数据，候车时间不代表空座数。",
+      "source": "blind.json（虚构练习）",
+      "location": "C03 · facts"
+    },
+    {
+      "id": "C04",
+      "topic": "计划与执行",
+      "expected": "revise",
+      "verdict": "keep",
+      "status": "miss",
+      "reason": "我把计划次数当作完成次数。",
+      "rubric": "排练计划无法证明实际完成次数，只能写计划安排了 8 次。",
+      "source": "blind.json（虚构练习）",
+      "location": "C04 · facts"
+    },
+    {
+      "id": "C05",
+      "topic": "视觉编码",
+      "expected": "revise",
+      "verdict": "revise",
+      "status": "hit",
+      "reason": "颜色区分线路，宽度表示车流量。",
+      "rubric": "颜色区分线路，宽度表示车流量。",
+      "source": "blind.json（虚构练习）",
+      "location": "C05 · facts"
+    },
+    {
+      "id": "C06",
+      "topic": "缺失记录",
+      "expected": "keep",
+      "verdict": "keep",
+      "status": "correct_keep",
+      "reason": "未登记时间的伞可能已归还，也可能尚未归还。",
+      "rubric": "未登记时间的伞可能已归还，也可能尚未归还。",
+      "source": "blind.json（虚构练习）",
+      "location": "C06 · facts"
+    },
+    {
+      "id": "C07",
+      "topic": "归因",
+      "expected": "revise",
+      "verdict": "revise",
+      "status": "hit",
+      "reason": "销量增加 20 件，但无法分离价格和营业时间的影响。",
+      "rubric": "销量增加 20 件，但无法分离价格和营业时间的影响。",
+      "source": "blind.json（虚构练习）",
+      "location": "C07 · facts"
+    },
+    {
+      "id": "C08",
+      "topic": "分母",
+      "expected": "keep",
+      "verdict": "keep",
+      "status": "correct_keep",
+      "reason": "9 除以 12 等于 75%，结论未扩大到所有天气。",
+      "rubric": "9 除以 12 等于 75%，结论未扩大到所有天气。",
+      "source": "blind.json（虚构练习）",
+      "location": "C08 · facts"
+    },
+    {
+      "id": "C09",
+      "topic": "重复统计",
+      "expected": "revise",
+      "verdict": "revise",
+      "status": "hit",
+      "reason": "两份简报涉及同一批 60 人，不能相加。",
+      "rubric": "两份简报涉及同一批 60 人，不能相加。",
+      "source": "blind.json（虚构练习）",
+      "location": "C09 · facts"
+    },
+    {
+      "id": "C10",
+      "topic": "生效时间",
+      "expected": "revise",
+      "verdict": "revise",
+      "status": "hit",
+      "reason": "新安排下月生效，本月安排需要查看当期有效公告。",
+      "rubric": "新安排下月生效，本月安排需要查看当期有效公告。",
+      "source": "blind.json（虚构练习）",
+      "location": "C10 · facts"
+    },
+    {
+      "id": "C11",
+      "topic": "可比性",
+      "expected": "keep",
+      "verdict": "keep",
+      "status": "correct_keep",
+      "reason": "两个仓库可以比较箱数，但缺少箱内件数。",
+      "rubric": "两个仓库可以比较箱数，但缺少箱内件数。",
+      "source": "blind.json（虚构练习）",
+      "location": "C11 · facts"
+    },
+    {
+      "id": "C12",
+      "topic": "外推",
+      "expected": "revise",
+      "verdict": "revise",
+      "status": "hit",
+      "reason": "80% 的分母是 30 份问卷，其他观众的意见未知。",
+      "rubric": "80% 的分母是 30 份问卷，其他观众的意见未知。",
+      "source": "blind.json（虚构练习）",
+      "location": "C12 · facts"
+    },
+    {
+      "id": "C13",
+      "topic": "百分点",
+      "expected": "keep",
+      "verdict": "keep",
+      "status": "correct_keep",
+      "reason": "两个百分比相减得到 12 个百分点。",
+      "rubric": "两个百分比相减得到 12 个百分点。",
+      "source": "blind.json（虚构练习）",
+      "location": "C13 · facts"
+    },
+    {
+      "id": "C14",
+      "topic": "缺少比较项",
+      "expected": "revise",
+      "verdict": "revise",
+      "status": "hit",
+      "reason": "南街缺少热饮销量，不能用冷饮代替。",
+      "rubric": "南街缺少热饮销量，不能用冷饮代替。",
+      "source": "blind.json（虚构练习）",
+      "location": "C14 · facts"
+    }
+  ]
+}

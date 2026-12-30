@@ -1,0 +1,4 @@
+﻿record_id,pmid,doi,title,abstract,queries,decision,reason,kind,study_id,fulltext,audit,locator,directions,measured,acted,improved,claim_ids
+PMID:900000001,900000001,10.9999/cwdemo1,合成报告一,示范用例。,wide|branch,pending,,,,,,,,,,,
+PMID:900000002,900000002,,合成报告二,,wide,pending,,,,,,,,,,,
+PMID:900000003,900000003,10.9999/cwdemo3,合成报告三,,branch,pending,,,,,,,,,,,

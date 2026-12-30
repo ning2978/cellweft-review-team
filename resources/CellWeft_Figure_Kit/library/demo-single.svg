@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="264" viewBox="0 0 480 264" font-family="Arial, Helvetica, sans-serif">
+<title>One observation per unit</title>
+<desc>8 units · 1 observation per unit. Fictional example.</desc>
+<rect width="480" height="264" fill="#FFFFFF"/>
+<g id="demo-single-heading">
+<text x="20" y="34" text-anchor="start" font-size="21" fill="#173449" font-weight="700">One observation per unit</text><text x="460" y="33" text-anchor="end" font-size="13" fill="#006864" font-weight="700">EXAMPLE</text><path d="M20 50L460 50" stroke="#D1DFE6" stroke-width="1" fill="none"/>
+</g>
+<g id="demo-single-items">
+<rect x="23" y="79" width="49" height="100" rx="6" fill="#F4F9FB" stroke="#95B2C0" stroke-width="2"/><text x="47.5" y="109" text-anchor="middle" font-size="16" fill="#173449" font-weight="600">U1</text><circle cx="47.5" cy="145" r="17" fill="#006864"/><text x="47.5" y="151" text-anchor="middle" font-size="16" fill="#FFFFFF" font-weight="600">1</text>
+<rect x="78" y="79" width="49" height="100" rx="6" fill="#F4F9FB" stroke="#95B2C0" stroke-width="2"/><text x="102.5" y="109" text-anchor="middle" font-size="16" fill="#173449" font-weight="600">U2</text><circle cx="102.5" cy="145" r="17" fill="#006864"/><text x="102.5" y="151" text-anchor="middle" font-size="16" fill="#FFFFFF" font-weight="600">2</text>
+<rect x="133" y="79" width="49" height="100" rx="6" fill="#F4F9FB" stroke="#95B2C0" stroke-width="2"/><text x="157.5" y="109" text-anchor="middle" font-size="16" fill="#173449" font-weight="600">U3</text><circle cx="157.5" cy="145" r="17" fill="#006864"/><text x="157.5" y="151" text-anchor="middle" font-size="16" fill="#FFFFFF" font-weight="600">3</text>
+<rect x="188" y="79" width="49" height="100" rx="6" fill="#F4F9FB" stroke="#95B2C0" stroke-width="2"/><text x="212.5" y="109" text-anchor="middle" font-size="16" fill="#173449" font-weight="600">U4</text><circle cx="212.5" cy="145" r="17" fill="#006864"/><text x="212.5" y="151" text-anchor="middle" font-size="16" fill="#FFFFFF" font-weight="600">4</text>
+<rect x="243" y="79" width="49" height="100" rx="6" fill="#F4F9FB" stroke="#95B2C0" stroke-width="2"/><text x="267.5" y="109" text-anchor="middle" font-size="16" fill="#173449" font-weight="600">U5</text><circle cx="267.5" cy="145" r="17" fill="#006864"/><text x="267.5" y="151" text-anchor="middle" font-size="16" fill="#FFFFFF" font-weight="600">5</text>
+<rect x="298" y="79" width="49" height="100" rx="6" fill="#F4F9FB" stroke="#95B2C0" stroke-width="2"/><text x="322.5" y="109" text-anchor="middle" font-size="16" fill="#173449" font-weight="600">U6</text><circle cx="322.5" cy="145" r="17" fill="#006864"/><text x="322.5" y="151" text-anchor="middle" font-size="16" fill="#FFFFFF" font-weight="600">6</text>
+<rect x="353" y="79" width="49" height="100" rx="6" fill="#F4F9FB" stroke="#95B2C0" stroke-width="2"/><text x="377.5" y="109" text-anchor="middle" font-size="16" fill="#173449" font-weight="600">U7</text><circle cx="377.5" cy="145" r="17" fill="#006864"/><text x="377.5" y="151" text-anchor="middle" font-size="16" fill="#FFFFFF" font-weight="600">7</text>
+<rect x="408" y="79" width="49" height="100" rx="6" fill="#F4F9FB" stroke="#95B2C0" stroke-width="2"/><text x="432.5" y="109" text-anchor="middle" font-size="16" fill="#173449" font-weight="600">U8</text><circle cx="432.5" cy="145" r="17" fill="#006864"/><text x="432.5" y="151" text-anchor="middle" font-size="16" fill="#FFFFFF" font-weight="600">8</text>
+</g>
+<g id="demo-single-summary">
+<rect x="20" y="207" width="440" height="42" rx="6" fill="#EFF5F8" stroke="none" stroke-width="2"/><text x="240" y="234" text-anchor="middle" font-size="17" fill="#173449" font-weight="600">8 units · 1 observation per unit</text>
+</g>
+</svg>

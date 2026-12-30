@@ -1,0 +1,74 @@
+{
+  "project": "DEMO-MUS",
+  "version": "demo-r1",
+  "scope": "虚构博物馆导览",
+  "editor_minutes": null,
+  "evidence": [
+    {
+      "id": "E1",
+      "citation": "虚构博物馆导览 · 导览日报",
+      "locator": "note1.md 摘录",
+      "status": "audit_only",
+      "finding": "周六记录了 80 次导览二维码扫描。"
+    },
+    {
+      "id": "E2",
+      "citation": "虚构博物馆导览 · 馆内提案",
+      "locator": "note2.md 摘录",
+      "status": "design",
+      "finding": "提案拟对比两种路线下的排队时间。"
+    }
+  ],
+  "files": [
+    {
+      "id": "N1",
+      "kind": "text",
+      "file": "note1.md",
+      "location": "拟稿",
+      "anchor": "周六有 80 次扫描。"
+    },
+    {
+      "id": "N2",
+      "kind": "text",
+      "file": "note2.md",
+      "location": "拟稿",
+      "anchor": "拟将排队时间作为路线比较指标。"
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "MUS-01",
+      "type": "audit",
+      "claim": "周六有 80 次扫描。",
+      "comparison": "扫描与完整收听",
+      "fixed": "周六",
+      "endpoint": "扫描次数",
+      "cannot_infer": "无法据此判断有多少访客完整听完。",
+      "reopen_if": "补到匿名汇总的完整播放记录",
+      "check_question": "扫描是一人一次吗？",
+      "sources": [
+        "E1"
+      ],
+      "links": [
+        "N1"
+      ]
+    },
+    {
+      "claim_id": "MUS-02",
+      "type": "design",
+      "claim": "拟将排队时间作为路线比较指标。",
+      "comparison": "路线甲和路线乙",
+      "fixed": "相同时段",
+      "endpoint": "排队时间",
+      "cannot_infer": "不能预先主张路线甲更快。",
+      "reopen_if": "取得分路线记录",
+      "check_question": "哪一项已经测量？",
+      "sources": [
+        "E2"
+      ],
+      "links": [
+        "N2"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+* text=auto eol=lf
+resources/** -text
+/quality/pilot/** -text
+*.svg -text
+*.png binary
+*.jpg binary
+*.jpeg binary

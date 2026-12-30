@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="264" viewBox="0 0 480 264" font-family="Arial, Helvetica, sans-serif">
+<title>Two shared records</title>
+<desc>5 + 5 − 2 = 8 unique records. Fictional example.</desc>
+<rect width="480" height="264" fill="#FFFFFF"/>
+<g id="demo-overlap-heading">
+<text x="20" y="34" text-anchor="start" font-size="21" fill="#173449" font-weight="700">Two shared records</text><text x="460" y="33" text-anchor="end" font-size="13" fill="#006864" font-weight="700">EXAMPLE</text><path d="M20 50L460 50" stroke="#D1DFE6" stroke-width="1" fill="none"/>
+</g>
+<g id="demo-overlap-items">
+<text x="20" y="97" text-anchor="start" font-size="17" fill="#173449" font-weight="600">List A</text><rect x="98" y="72" width="52" height="38" rx="19" fill="#D5F3EF" stroke="#006864" stroke-width="2"/><text x="124" y="97" text-anchor="middle" font-size="16" fill="#006864" font-weight="600">R1</text>
+<rect x="174" y="72" width="52" height="38" rx="19" fill="#D5F3EF" stroke="#006864" stroke-width="2"/><text x="200" y="97" text-anchor="middle" font-size="16" fill="#006864" font-weight="600">R2</text>
+<rect x="250" y="72" width="52" height="38" rx="19" fill="#D5F3EF" stroke="#006864" stroke-width="2"/><text x="276" y="97" text-anchor="middle" font-size="16" fill="#006864" font-weight="600">R3</text>
+<rect x="326" y="72" width="52" height="38" rx="2" fill="#FFEBDC" stroke="#9A461E" stroke-width="2"/><text x="352" y="97" text-anchor="middle" font-size="16" fill="#9A461E" font-weight="600">R4</text>
+<rect x="402" y="72" width="52" height="38" rx="2" fill="#FFEBDC" stroke="#9A461E" stroke-width="2"/><text x="428" y="97" text-anchor="middle" font-size="16" fill="#9A461E" font-weight="600">R5</text><text x="20" y="169" text-anchor="start" font-size="17" fill="#173449" font-weight="600">List B</text><rect x="98" y="144" width="52" height="38" rx="2" fill="#FFEBDC" stroke="#9A461E" stroke-width="2"/><text x="124" y="169" text-anchor="middle" font-size="16" fill="#9A461E" font-weight="600">R4</text>
+<rect x="174" y="144" width="52" height="38" rx="2" fill="#FFEBDC" stroke="#9A461E" stroke-width="2"/><text x="200" y="169" text-anchor="middle" font-size="16" fill="#9A461E" font-weight="600">R5</text>
+<rect x="250" y="144" width="52" height="38" rx="19" fill="#D5F3EF" stroke="#006864" stroke-width="2"/><text x="276" y="169" text-anchor="middle" font-size="16" fill="#006864" font-weight="600">R6</text>
+<rect x="326" y="144" width="52" height="38" rx="19" fill="#D5F3EF" stroke="#006864" stroke-width="2"/><text x="352" y="169" text-anchor="middle" font-size="16" fill="#006864" font-weight="600">R7</text>
+<rect x="402" y="144" width="52" height="38" rx="19" fill="#D5F3EF" stroke="#006864" stroke-width="2"/><text x="428" y="169" text-anchor="middle" font-size="16" fill="#006864" font-weight="600">R8</text>
+</g>
+<g id="demo-overlap-summary">
+<rect x="20" y="207" width="440" height="42" rx="6" fill="#EFF5F8" stroke="none" stroke-width="2"/><text x="240" y="234" text-anchor="middle" font-size="17" fill="#173449" font-weight="600">5 + 5 − 2 = 8 unique records</text>
+</g>
+</svg>

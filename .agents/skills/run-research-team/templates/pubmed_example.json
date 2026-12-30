@@ -1,0 +1,17 @@
+{
+  "description": "医学教育模拟检索练习。示范用计划，未联网执行。请按具体任务复核检索语义、时间范围和已知文献。",
+  "queries": [
+    {
+      "id": "broad",
+      "term": "(\"medical education\"[Title/Abstract] OR \"medical students\"[Title/Abstract]) AND (\"simulation training\"[Title/Abstract] OR \"simulation-based education\"[Title/Abstract])"
+    },
+    {
+      "id": "transfer",
+      "term": "\"medical students\"[Title/Abstract] AND simulation[Title/Abstract] AND (\"skill transfer\"[Title/Abstract] OR retention[Title/Abstract] OR \"transfer of learning\"[Title/Abstract])"
+    },
+    {
+      "id": "limits",
+      "term": "\"medical education\"[Title/Abstract] AND simulation[Title/Abstract] AND (bias[Title/Abstract] OR \"no difference\"[Title/Abstract] OR \"practice effect\"[Title/Abstract])"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "manuscript_id": "DEMO-STATION",
+  "version": "demo-r3",
+  "scope": "虚构车站登记表，图 1 的两个面板",
+  "sha256": "e912a4d27f247b7212deffb886b5f7e22376d747596dd566775924b681e250ec",
+  "case_type": "training",
+  "jobs": {},
+  "reviews": [
+    {
+      "manuscript_id": "DEMO-STATION",
+      "version": "demo-r3",
+      "scope": "虚构车站登记表，图 1 的两个面板",
+      "sha256": "e912a4d27f247b7212deffb886b5f7e22376d747596dd566775924b681e250ec",
+      "id": "SIM-1",
+      "source": "模拟内审，仅用于验证结构",
+      "origin": "internal",
+      "state": "received",
+      "items": [
+        {
+          "id": "R01",
+          "claim_id": "STN-01",
+          "issue_id": "MISS",
+          "location": "图 1A",
+          "opinion": "需在图注说明记录缺失的含义。",
+          "level": "建议",
+          "priority": "P2",
+          "ruling": "部分采纳",
+          "reason": "已说明未登记，补充交代不能判断车次是否取消。",
+          "evidence": "图 1 底部及图注 A",
+          "reopen_if": "删除说明时"
+        },
+        {
+          "id": "R02",
+          "claim_id": "STN-02",
+          "issue_id": "RULE",
+          "location": "图 1B",
+          "opinion": "准点的分钟阈值是多少？",
+          "level": "待核",
+          "priority": "P1",
+          "ruling": "待核",
+          "reason": "摘要只给出准点标记。",
+          "gap": "缺少原始阈值定义。",
+          "impact": "不同口径不能直接比较。",
+          "interim": "按摘要已标记的类别陈述。",
+          "reopen_if": "收到准点定义时"
+        }
+      ]
+    }
+  ]
+}

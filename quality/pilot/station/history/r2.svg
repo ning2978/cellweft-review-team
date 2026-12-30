@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="494" viewBox="0 0 1040 494" font-family="Arial, sans-serif" fill="#18304b">
+<title>Fictional station log. Demonstration only.</title>
+<rect width="1040" height="494" fill="#f4f7fa"/>
+<text x="42" y="48" font-size="29" fill="#18304b" font-weight="700">Arrival log   /   16 scheduled trips</text>
+<text x="776" y="46" font-size="16" fill="#526982" font-weight="700">FICTIONAL EXAMPLE   /   V2</text>
+<g id="counts">
+<rect x="40" y="87" width="467" height="340" rx="16" fill="#ffffff"/>
+<text x="72" y="133" font-size="17" fill="#4c647d" font-weight="700">A    /    RECORDS</text>
+<text x="72" y="193" font-size="35" fill="#18304b" font-weight="700">10 logged arrivals</text>
+<rect x="72" y="227" width="41" height="41" rx="5" fill="#067b62"/>
+<rect x="123" y="227" width="41" height="41" rx="5" fill="#067b62"/>
+<rect x="174" y="227" width="41" height="41" rx="5" fill="#067b62"/>
+<rect x="225" y="227" width="41" height="41" rx="5" fill="#067b62"/>
+<rect x="276" y="227" width="41" height="41" rx="5" fill="#067b62"/>
+<rect x="327" y="227" width="41" height="41" rx="5" fill="#067b62"/>
+<rect x="378" y="227" width="41" height="41" rx="5" fill="#067b62"/>
+<rect x="429" y="227" width="41" height="41" rx="5" fill="#067b62"/>
+<rect x="72" y="280" width="41" height="41" rx="5" fill="#067b62"/>
+<rect x="123" y="280" width="41" height="41" rx="5" fill="#067b62"/>
+<rect x="174" y="280" width="41" height="41" rx="5" fill="#c3cedb"/>
+<rect x="225" y="280" width="41" height="41" rx="5" fill="#c3cedb"/>
+<rect x="276" y="280" width="41" height="41" rx="5" fill="#c3cedb"/>
+<rect x="327" y="280" width="41" height="41" rx="5" fill="#c3cedb"/>
+<rect x="378" y="280" width="41" height="41" rx="5" fill="#c3cedb"/>
+<rect x="429" y="280" width="41" height="41" rx="5" fill="#c3cedb"/>
+<text x="72" y="368" font-size="21" fill="#18304b" font-weight="400">6 missing entries</text>
+<text x="72" y="401" font-size="17" fill="#536b80" font-weight="400">One square per scheduled trip.</text>
+</g>
+<g id="punctuality">
+<rect x="533" y="87" width="467" height="340" rx="16" fill="#ffffff"/>
+<text x="565" y="133" font-size="17" fill="#4c647d" font-weight="700">B    /    PUNCTUALITY</text>
+<text x="565" y="193" font-size="35" fill="#18304b" font-weight="700">8 on time</text>
+<rect x="565" y="227" width="34" height="94" rx="6" fill="#2167a5"/>
+<rect x="605" y="227" width="34" height="94" rx="6" fill="#2167a5"/>
+<rect x="645" y="227" width="34" height="94" rx="6" fill="#2167a5"/>
+<rect x="685" y="227" width="34" height="94" rx="6" fill="#2167a5"/>
+<rect x="725" y="227" width="34" height="94" rx="6" fill="#2167a5"/>
+<rect x="765" y="227" width="34" height="94" rx="6" fill="#2167a5"/>
+<rect x="805" y="227" width="34" height="94" rx="6" fill="#2167a5"/>
+<rect x="845" y="227" width="34" height="94" rx="6" fill="#2167a5"/>
+<rect x="885" y="227" width="34" height="94" rx="6" fill="#ca731e"/>
+<rect x="925" y="227" width="34" height="94" rx="6" fill="#ca731e"/>
+<text x="565" y="368" font-size="21" fill="#18304b" font-weight="400">2 late</text>
+<text x="565" y="401" font-size="17" fill="#536b80" font-weight="400">One bar per entry.</text>
+</g>
+<text x="42" y="468" font-size="17" fill="#445e76" font-weight="400">Demonstration data only.</text>
+</svg>

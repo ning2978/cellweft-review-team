@@ -1,0 +1,76 @@
+{
+  "manuscript_id": "DEMO",
+  "version": "r1",
+  "scope": "Fig.3",
+  "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+  "case_type": "training",
+  "jobs": {},
+  "reviews": [
+    {
+      "manuscript_id": "DEMO",
+      "version": "r1",
+      "scope": "Fig.3",
+      "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "id": "R1",
+      "source": "合成内审 A",
+      "origin": "internal",
+      "state": "received",
+      "items": [
+        {
+          "claim_id": "W-03",
+          "issue_id": "Q1",
+          "id": "M1",
+          "location": "Fig.3B",
+          "opinion": "勾号暗示新闸机已缩短排队时间。",
+          "level": "必改",
+          "ruling": "采纳",
+          "evidence": "演示稿图注第 1 行仅列拟议设计",
+          "priority": "P1",
+          "reason": "尚无两组排队时间对照记录。",
+          "impact": "会让读者把拟议布局当成已验证的改进。",
+          "acceptance": "图中能辨认拟议比较。",
+          "reopen_if": "新稿重新加入优劣标记。"
+        },
+        {
+          "claim_id": "W-03",
+          "issue_id": "Q2",
+          "id": "M2",
+          "location": "Fig.3A",
+          "opinion": "图中缺少 A 组闸机。",
+          "level": "建议",
+          "ruling": "误判",
+          "evidence": "演示稿图 3A",
+          "priority": "P2",
+          "reason": "左侧已标出 A 组闸机。",
+          "reopen_if": "调整分组。"
+        },
+        {
+          "claim_id": "W-03",
+          "issue_id": "Q3",
+          "id": "M3",
+          "location": "Fig.3B",
+          "opinion": "客流曲线时间窗是否可比？",
+          "level": "待核",
+          "ruling": "待核",
+          "priority": "P2",
+          "reason": "未见两条曲线的计时范围。",
+          "reopen_if": "取得原图和比较方法。",
+          "gap": "缺少客流原图和统计时间窗。",
+          "impact": "无法判断可比性",
+          "interim": "仅列出待比较的指标。"
+        }
+      ]
+    },
+    {
+      "manuscript_id": "DEMO",
+      "version": "r1",
+      "scope": "Fig.3",
+      "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "id": "R2",
+      "source": "合成外审 B",
+      "origin": "external",
+      "state": "pending",
+      "items": []
+    }
+  ]
+}

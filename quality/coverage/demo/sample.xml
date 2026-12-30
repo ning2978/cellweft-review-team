@@ -1,0 +1,4 @@
+<PubmedArticleSet>
+<PubmedArticle><MedlineCitation><PMID>900000001</PMID><Article><ArticleTitle>合成报告一</ArticleTitle><Abstract><AbstractText>示范用例。</AbstractText></Abstract></Article></MedlineCitation><PubmedData><ArticleIdList><ArticleId IdType="doi">10.9999/cwdemo1</ArticleId></ArticleIdList></PubmedData></PubmedArticle>
+<PubmedArticle><MedlineCitation><PMID>900000002</PMID><Article><ArticleTitle>合成报告二</ArticleTitle></Article></MedlineCitation></PubmedArticle>
+</PubmedArticleSet>

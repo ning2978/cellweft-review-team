@@ -1,0 +1,128 @@
+[
+  {
+    "id": "demo-paired",
+    "file": "demo-paired.svg",
+    "zh": "同一对象重复测量",
+    "name": "Repeated measures",
+    "category": "design",
+    "tags": [
+      "配对",
+      "重复测量",
+      "设计",
+      "paired",
+      "repeated"
+    ],
+    "note": "竖线连接同一对象的两次观察。四个对象共八条记录。",
+    "format": "SVG",
+    "author": "CellWeft",
+    "source": "make_examples.cjs",
+    "license": "Project terms",
+    "attribution": "CellWeft · demo-paired · Repeated measures. AI-assisted vector code, fictional example. Project terms apply.",
+    "sha256": "0844229aebbc40a7a4dbdb4761551343bf398fd6a0d83874dfc0a6173cf22e40"
+  },
+  {
+    "id": "demo-independent",
+    "file": "demo-independent.svg",
+    "zh": "两组不同对象",
+    "name": "Independent groups",
+    "category": "design",
+    "tags": [
+      "独立组",
+      "组间比较",
+      "设计",
+      "independent"
+    ],
+    "note": "两组各四个不同对象。列对齐仅用于排版，不表示个体匹配。",
+    "format": "SVG",
+    "author": "CellWeft",
+    "source": "make_examples.cjs",
+    "license": "Project terms",
+    "attribution": "CellWeft · demo-independent · Independent groups. AI-assisted vector code, fictional example. Project terms apply.",
+    "sha256": "4d7e91d7c763db8149aa51183d45794955671eebdd94cae8419ff4b9e9277183"
+  },
+  {
+    "id": "demo-nested",
+    "file": "demo-nested.svg",
+    "zh": "同一单元内多次观察",
+    "name": "Observations within units",
+    "category": "sampling",
+    "tags": [
+      "抽样",
+      "层级",
+      "嵌套",
+      "重复",
+      "观察",
+      "cluster",
+      "nested"
+    ],
+    "note": "边框表示抽样单元，圆点表示观察记录。仅凭数量不能判定统计独立性。",
+    "format": "SVG",
+    "author": "CellWeft",
+    "source": "make_examples.cjs",
+    "license": "Project terms",
+    "attribution": "CellWeft · demo-nested · Observations within units. AI-assisted vector code, fictional example. Project terms apply.",
+    "sha256": "4365d425a83314d16f95d62db887d38c135a2a9275bdb8f35167d1aa402e8a06"
+  },
+  {
+    "id": "demo-single",
+    "file": "demo-single.svg",
+    "zh": "每个单元观察一次",
+    "name": "One observation per unit",
+    "category": "sampling",
+    "tags": [
+      "抽样",
+      "观察",
+      "单次",
+      "sampling",
+      "unit"
+    ],
+    "note": "边框表示抽样单元，圆点表示观察记录。仅凭数量不能判定统计独立性。",
+    "format": "SVG",
+    "author": "CellWeft",
+    "source": "make_examples.cjs",
+    "license": "Project terms",
+    "attribution": "CellWeft · demo-single · One observation per unit. AI-assisted vector code, fictional example. Project terms apply.",
+    "sha256": "1cf93d2d863ab494f874abf5fb000efd1e712f298647e377ecce26c93ff7e817"
+  },
+  {
+    "id": "demo-overlap",
+    "file": "demo-overlap.svg",
+    "zh": "两表有重复记录",
+    "name": "Two shared records",
+    "category": "deduplication",
+    "tags": [
+      "去重",
+      "交集",
+      "重叠",
+      "检索",
+      "overlap"
+    ],
+    "note": "方框中的 R4 和 R5 各出现两次。按记录编号合并后共八条。",
+    "format": "SVG",
+    "author": "CellWeft",
+    "source": "make_examples.cjs",
+    "license": "Project terms",
+    "attribution": "CellWeft · demo-overlap · Two shared records. AI-assisted vector code, fictional example. Project terms apply.",
+    "sha256": "906d3c8ad36610558be8b6d91d94472e927e35c3d080a182371679fba5c934a0"
+  },
+  {
+    "id": "demo-disjoint",
+    "file": "demo-disjoint.svg",
+    "zh": "两表无重复记录",
+    "name": "No shared records",
+    "category": "deduplication",
+    "tags": [
+      "去重",
+      "无交集",
+      "检索",
+      "disjoint"
+    ],
+    "note": "两表的编号均不重复。按记录编号合并后共十条。",
+    "format": "SVG",
+    "author": "CellWeft",
+    "source": "make_examples.cjs",
+    "license": "Project terms",
+    "attribution": "CellWeft · demo-disjoint · No shared records. AI-assisted vector code, fictional example. Project terms apply.",
+    "sha256": "b153e50acfaf51d64f2487e7845cff0e7dbaeacb0731f4be673fc2d2c5877924"
+  }
+]

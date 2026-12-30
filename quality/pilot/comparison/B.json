@@ -1,0 +1,72 @@
+[
+  {
+    "id": "C01",
+    "verdict": "revise",
+    "reason": "50 是借阅笔数。同一读者可能借多本，人数需按读者编号另算。"
+  },
+  {
+    "id": "C02",
+    "verdict": "keep",
+    "reason": "19 减 16 等于 3，比较限于同一入口的两个时段。"
+  },
+  {
+    "id": "C03",
+    "verdict": "keep",
+    "reason": "表里没有空座数据，候车时间不代表空座数。"
+  },
+  {
+    "id": "C04",
+    "verdict": "revise",
+    "reason": "排练计划无法证明实际完成次数，只能写计划安排了 8 次。"
+  },
+  {
+    "id": "C05",
+    "verdict": "revise",
+    "reason": "颜色区分线路，宽度表示车流量。"
+  },
+  {
+    "id": "C06",
+    "verdict": "keep",
+    "reason": "未登记时间的伞可能已归还，也可能尚未归还。"
+  },
+  {
+    "id": "C07",
+    "verdict": "revise",
+    "reason": "销量增加 20 件，但无法分离价格和营业时间的影响。"
+  },
+  {
+    "id": "C08",
+    "verdict": "revise",
+    "reason": "我还想知道晴天的情况。"
+  },
+  {
+    "id": "C09",
+    "verdict": "keep",
+    "reason": "我按简报数量相加。"
+  },
+  {
+    "id": "C10",
+    "verdict": "keep",
+    "reason": "我认为新版公告即刻生效。"
+  },
+  {
+    "id": "C11",
+    "verdict": "keep",
+    "reason": "两个仓库可以比较箱数，但缺少箱内件数。"
+  },
+  {
+    "id": "C12",
+    "verdict": "revise",
+    "reason": "80% 的分母是 30 份问卷，其他观众的意见未知。"
+  },
+  {
+    "id": "C13",
+    "verdict": "keep",
+    "reason": "两个百分比相减得到 12 个百分点。"
+  },
+  {
+    "id": "C14",
+    "verdict": "revise",
+    "reason": "南街缺少热饮销量，不能用冷饮代替。"
+  }
+]

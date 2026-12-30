@@ -1,0 +1,159 @@
+{
+  "schema": 1,
+  "project": "DEMO-STATION",
+  "version": "demo-r3",
+  "scope": "虚构车站登记表，图 1 的两个面板",
+  "claims": {
+    "STN-01": {
+      "claim": "16 个计划车次中，10 个登记了抵达时间。",
+      "type": "audit",
+      "files": {
+        "BODY": {
+          "path": "text.md",
+          "at": "第 1 段",
+          "hash": "1f5f43096daaacbd853f66b231d3b84bd29a890b8e79a48ccf75021a49f706a9",
+          "meta": "aa151cb268c53fe47e49b4e2304f2064e7a41f1a55aa52a40de61c4eadead524"
+        },
+        "LEG": {
+          "path": "legend.md",
+          "at": "图 1A、B",
+          "hash": "c15095b54d75ba440a97f3f645dc94ab06e804497122d866c62ba896e5342efc",
+          "meta": "f6394b8b8941cf4416718e964e39c5a25c04c9796a119dec815221536f911bec"
+        },
+        "NOTE": {
+          "path": "notes.md",
+          "at": "A、B 段",
+          "hash": "f723d02a359f198d9ad0bf38c0340017a2b3c2d72fc893161b956b2e1ef4ba47",
+          "meta": "17056a1cdc23b606e981e1777fe5f52b251883c5cceff8026937261f3650b8a8"
+        },
+        "PNG": {
+          "path": "panel.png",
+          "at": "A、B",
+          "hash": "e912a4d27f247b7212deffb886b5f7e22376d747596dd566775924b681e250ec",
+          "meta": "b7dc646057870285924b0a1393adf7ff7ed61cb46317838a4be63d683e950948"
+        },
+        "SVG": {
+          "path": "panel.svg",
+          "at": "A、B",
+          "hash": "f52f512d0e08556f7266f602e9037d7d5e9a4cfcac44d340f7e874346f5940e7",
+          "meta": "7e4ea4a42ffb6841edda8dcfb5f47717ef77e0f3446ce41c10066348e558b843"
+        }
+      },
+      "issues": [
+        "仅按已核范围表述，核原始资料后再扩大判断",
+        "counts 仅供内部或待核，未作投稿判断"
+      ],
+      "sources": [
+        "STN-E1"
+      ],
+      "source_locations": [
+        {
+          "id": "STN-E1",
+          "citation": "虚构调度摘要",
+          "locator": "A 段",
+          "status": "audit_only"
+        }
+      ],
+      "panels": [
+        {
+          "element": "counts",
+          "meaning": "16 个计划车次中，10 个登记了抵达时间。",
+          "risk": "把登记看成准点。",
+          "source": "SVG",
+          "export": "PNG",
+          "legend": "LEG"
+        }
+      ],
+      "check_question": "绿色方格代表准点还是登记？",
+      "cannot_infer": "缺记录无法证明取消或晚点。",
+      "basis": "ad154083cb0d42663fd04f6a4452d195885b84d2b9f258cea4ba5c6db37fc8ab",
+      "content": "6a502cfb487ba7c4ecf08603761bab7704267a7fed9e7fada05af9982774ae64",
+      "reopen_if": "补到逐车记录或调整计划车次"
+    },
+    "STN-02": {
+      "claim": "已登记的 10 个车次中有 8 个标为准点。",
+      "type": "audit",
+      "files": {
+        "BODY": {
+          "path": "text.md",
+          "at": "第 1 段",
+          "hash": "1f5f43096daaacbd853f66b231d3b84bd29a890b8e79a48ccf75021a49f706a9",
+          "meta": "aa151cb268c53fe47e49b4e2304f2064e7a41f1a55aa52a40de61c4eadead524"
+        },
+        "LEG": {
+          "path": "legend.md",
+          "at": "图 1A、B",
+          "hash": "c15095b54d75ba440a97f3f645dc94ab06e804497122d866c62ba896e5342efc",
+          "meta": "f6394b8b8941cf4416718e964e39c5a25c04c9796a119dec815221536f911bec"
+        },
+        "NOTE": {
+          "path": "notes.md",
+          "at": "A、B 段",
+          "hash": "f723d02a359f198d9ad0bf38c0340017a2b3c2d72fc893161b956b2e1ef4ba47",
+          "meta": "17056a1cdc23b606e981e1777fe5f52b251883c5cceff8026937261f3650b8a8"
+        },
+        "PNG": {
+          "path": "panel.png",
+          "at": "A、B",
+          "hash": "e912a4d27f247b7212deffb886b5f7e22376d747596dd566775924b681e250ec",
+          "meta": "b7dc646057870285924b0a1393adf7ff7ed61cb46317838a4be63d683e950948"
+        },
+        "SVG": {
+          "path": "panel.svg",
+          "at": "A、B",
+          "hash": "f52f512d0e08556f7266f602e9037d7d5e9a4cfcac44d340f7e874346f5940e7",
+          "meta": "7e4ea4a42ffb6841edda8dcfb5f47717ef77e0f3446ce41c10066348e558b843"
+        }
+      },
+      "issues": [
+        "仅按已核范围表述，核原始资料后再扩大判断",
+        "punctuality 仅供内部或待核，未作投稿判断"
+      ],
+      "sources": [
+        "STN-E2"
+      ],
+      "source_locations": [
+        {
+          "id": "STN-E2",
+          "citation": "虚构调度摘要",
+          "locator": "B 段",
+          "status": "audit_only"
+        }
+      ],
+      "panels": [
+        {
+          "element": "punctuality",
+          "meaning": "已登记的 10 个车次中有 8 个标为准点。",
+          "risk": "把 16 个计划车次当作分母。",
+          "source": "SVG",
+          "export": "PNG",
+          "legend": "LEG"
+        }
+      ],
+      "check_question": "蓝色条的统计分母是多少？",
+      "cannot_infer": "不能直接推算所有计划车次的准点比例。",
+      "basis": "7c05d8df5ea2ae5d3c7a2e9012bbb523d0d2a3a5f6290c7146e1973e0b98ab2b",
+      "content": "eab9811204c2de576449705de5e02f3d49fcce9ab65fa19b400c4372c1fa025c",
+      "reopen_if": "准点口径或已登记车次数变化"
+    }
+  },
+  "pending": [
+    {
+      "claim_id": "STN-01",
+      "task": "仅按已核范围表述，核原始资料后再扩大判断"
+    },
+    {
+      "claim_id": "STN-01",
+      "task": "counts 仅供内部或待核，未作投稿判断"
+    },
+    {
+      "claim_id": "STN-02",
+      "task": "仅按已核范围表述，核原始资料后再扩大判断"
+    },
+    {
+      "claim_id": "STN-02",
+      "task": "punctuality 仅供内部或待核，未作投稿判断"
+    }
+  ],
+  "submission": "未判断，需实际证据及作者终审"
+}

@@ -1,0 +1,149 @@
+{
+  "project": "DEMO-STATION",
+  "version": "demo-r3",
+  "scope": "虚构车站登记表，图 1 的两个面板",
+  "editor_minutes": null,
+  "evidence": [
+    {
+      "id": "STN-E1",
+      "citation": "虚构调度摘要",
+      "file_id": "NOTE",
+      "locator": "A 段",
+      "status": "audit_only",
+      "finding": "16 个计划车次中，10 个已登记抵达时间，6 个未登记。"
+    },
+    {
+      "id": "STN-E2",
+      "citation": "虚构调度摘要",
+      "file_id": "NOTE",
+      "locator": "B 段",
+      "status": "audit_only",
+      "finding": "10 个已登记车次中，8 个标为准点，2 个为晚点。"
+    }
+  ],
+  "files": [
+    {
+      "id": "BODY",
+      "kind": "text",
+      "file": "text.md",
+      "location": "第 1 段",
+      "anchor": "16 个计划车次"
+    },
+    {
+      "id": "LEG",
+      "kind": "legend",
+      "file": "legend.md",
+      "location": "图 1A、B",
+      "anchor": "未计入 B"
+    },
+    {
+      "id": "SVG",
+      "kind": "source",
+      "file": "panel.svg",
+      "location": "A、B"
+    },
+    {
+      "id": "PNG",
+      "kind": "export",
+      "file": "panel.png",
+      "location": "A、B"
+    },
+    {
+      "id": "NOTE",
+      "kind": "evidence",
+      "file": "notes.md",
+      "location": "A、B 段",
+      "anchor": "调度摘要"
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "STN-01",
+      "type": "audit",
+      "claim": "16 个计划车次中，10 个登记了抵达时间。",
+      "comparison": "有记录与无记录",
+      "fixed": "同一天全部计划车次",
+      "endpoint": "抵达时间是否有记录",
+      "cannot_infer": "缺记录无法证明取消或晚点。",
+      "reopen_if": "补到逐车记录或调整计划车次",
+      "check_question": "绿色方格代表准点还是登记？",
+      "sources": [
+        "STN-E1"
+      ],
+      "links": [
+        "BODY",
+        "LEG",
+        "SVG",
+        "PNG"
+      ],
+      "panels": [
+        {
+          "kind": "data",
+          "source": "SVG",
+          "export": "PNG",
+          "legend": "LEG",
+          "element": "counts",
+          "meaning": "16 个计划车次中，10 个登记了抵达时间。",
+          "encoding": "每格一个计划车次，绿色表示已登记，灰色缺记录。",
+          "evidence_class": "audit",
+          "risk": "把登记看成准点。",
+          "tool": "自制 SVG，AI 辅助编写，sharp 导出 PNG",
+          "rights": "自制示意图，无第三方图片。",
+          "production": "internal",
+          "reader": "模拟读者（测试数据）",
+          "blind": true,
+          "read_hash": "e912a4d27f247b7212deffb886b5f7e22376d747596dd566775924b681e250ec",
+          "review": "clear",
+          "first_read": "模拟复述。绿色是有记录的 10 个车次，其他 6 个情况未知。",
+          "consistency": "matched",
+          "reviewer": "模拟核验员（测试数据）",
+          "consistency_note": "模拟核验。正文、图注与本面板比较口径一致。"
+        }
+      ]
+    },
+    {
+      "claim_id": "STN-02",
+      "type": "audit",
+      "claim": "已登记的 10 个车次中有 8 个标为准点。",
+      "comparison": "准点与晚点标记",
+      "fixed": "限有抵达记录的 10 个车次",
+      "endpoint": "摘要中的准点标记",
+      "cannot_infer": "不能直接推算所有计划车次的准点比例。",
+      "reopen_if": "准点口径或已登记车次数变化",
+      "check_question": "蓝色条的统计分母是多少？",
+      "sources": [
+        "STN-E2"
+      ],
+      "links": [
+        "BODY",
+        "LEG",
+        "SVG",
+        "PNG"
+      ],
+      "panels": [
+        {
+          "kind": "data",
+          "source": "SVG",
+          "export": "PNG",
+          "legend": "LEG",
+          "element": "punctuality",
+          "meaning": "已登记的 10 个车次中有 8 个标为准点。",
+          "encoding": "每条一个已登记车次，蓝色为准点，橙色为晚点。",
+          "evidence_class": "audit",
+          "risk": "把 16 个计划车次当作分母。",
+          "tool": "自制 SVG，AI 辅助编写，sharp 导出 PNG",
+          "rights": "自制示意图，无第三方图片。",
+          "production": "internal",
+          "reader": "模拟读者（测试数据）",
+          "blind": true,
+          "read_hash": "e912a4d27f247b7212deffb886b5f7e22376d747596dd566775924b681e250ec",
+          "review": "clear",
+          "first_read": "模拟复述。有时间记录的 10 个车次中，8 个标为准点。",
+          "consistency": "matched",
+          "reviewer": "模拟核验员（测试数据）",
+          "consistency_note": "模拟核验。正文、图注与本面板比较口径一致。"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "project": "DEMO-LIB",
+  "version": "demo-r1",
+  "scope": "虚构图书馆借阅",
+  "editor_minutes": null,
+  "evidence": [
+    {
+      "id": "E1",
+      "citation": "虚构图书馆借阅 · 周报摘要",
+      "locator": "note1.md 摘录",
+      "status": "audit_only",
+      "finding": "周报统计了 50 笔借阅。"
+    },
+    {
+      "id": "E2",
+      "citation": "虚构图书馆借阅 · 读者反馈",
+      "locator": "note2.md 摘录",
+      "status": "pending",
+      "finding": "20 份回访问卷中，15 份勾选满意。未收到逐份问卷。"
+    }
+  ],
+  "files": [
+    {
+      "id": "N1",
+      "kind": "text",
+      "file": "note1.md",
+      "location": "拟稿",
+      "anchor": "周报只有 50 笔借阅记录。"
+    },
+    {
+      "id": "N2",
+      "kind": "text",
+      "file": "note2.md",
+      "location": "拟稿",
+      "anchor": "摘要所列满意问卷为 15 份。"
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "LIB-01",
+      "type": "audit",
+      "claim": "周报只有 50 笔借阅记录。",
+      "comparison": "借阅笔数与读者数",
+      "fixed": "本周",
+      "endpoint": "借阅笔数",
+      "cannot_infer": "未去重，不能推算独立读者数。",
+      "reopen_if": "获得可去重的读者编号",
+      "check_question": "笔数能代替人数吗？",
+      "sources": [
+        "E1"
+      ],
+      "links": [
+        "N1"
+      ]
+    },
+    {
+      "claim_id": "LIB-02",
+      "type": "audit",
+      "claim": "摘要所列满意问卷为 15 份。",
+      "comparison": "已答与未答问卷",
+      "fixed": "仅限 20 份回访问卷",
+      "endpoint": "勾选满意的问卷数",
+      "cannot_infer": "不能估算所有读者的满意率。",
+      "reopen_if": "收到问卷与抽样方案",
+      "check_question": "谁被纳入分母？",
+      "sources": [
+        "E2"
+      ],
+      "links": [
+        "N2"
+      ]
+    }
+  ]
+}

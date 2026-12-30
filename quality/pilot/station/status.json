@@ -1,0 +1,67 @@
+{
+  "project": "DEMO-STATION",
+  "version": "demo-r3",
+  "metrics": {
+    "editor_minutes": null,
+    "blind_clear": {
+      "n": 2,
+      "d": 2,
+      "fraction": 1.0,
+      "unassessed": 0
+    },
+    "text_figure_match": {
+      "n": 2,
+      "d": 2,
+      "fraction": 1.0,
+      "unassessed": 0
+    },
+    "recheck_closed": {
+      "n": 0,
+      "d": 0,
+      "fraction": null
+    }
+  },
+  "review": {
+    "case_type": "training",
+    "verified_external": 0,
+    "conflicts": [],
+    "open": [],
+    "pending": [
+      [
+        "STN-02",
+        "RULE"
+      ]
+    ],
+    "editorial_round": "待核项单列，其他部分可结束",
+    "counts_by_receipt": {
+      "SIM-1": {
+        "部分采纳": 1,
+        "独有采纳": 1,
+        "待核": 1
+      }
+    },
+    "receipts": {
+      "SIM-1": "internal"
+    }
+  },
+  "coverage": null,
+  "pending": [
+    {
+      "claim_id": "STN-01",
+      "task": "仅按已核范围表述，核原始资料后再扩大判断"
+    },
+    {
+      "claim_id": "STN-01",
+      "task": "counts 仅供内部或待核，未作投稿判断"
+    },
+    {
+      "claim_id": "STN-02",
+      "task": "仅按已核范围表述，核原始资料后再扩大判断"
+    },
+    {
+      "claim_id": "STN-02",
+      "task": "punctuality 仅供内部或待核，未作投稿判断"
+    }
+  ],
+  "submission": "未判断，作者终审"
+}
