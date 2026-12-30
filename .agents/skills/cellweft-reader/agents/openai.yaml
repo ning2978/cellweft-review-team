@@ -1,0 +1,4 @@
+interface:
+  display_name: "CellWeft 读者 Agent"
+  short_description: "试读项目简介或综述，复述读者看到的主线并定位最早的理解障碍"
+  default_prompt: "请用 $cellweft-reader 作为一位初次阅读的目标读者，只试读我给出的材料。先复述你的理解，再说最早需要回读的地方。保留原稿。"

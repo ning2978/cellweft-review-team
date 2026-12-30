@@ -16,11 +16,12 @@
 | 任务 | 可以直接说 | 本轮得到什么 |
 |---|---|---|
 | 选题 | 评估与已有综述的重合和增量，给我编辑判断 | 继续、调整或换题的原因，最强先例和可能改变判断的证据 |
+| 试读 | 以目标读者的身份只看这份引言或项目简介，先说你读出了什么 | 主问题、下一步预期、最早需要回读的原句 |
 | 只审 | 核对这版和外审意见，由主编裁决，保留原稿 | 应保留的观点、必改依据、有取舍价值的建议及待核事项 |
 | 审改 | 按最新版团队继续审改，保留旧版 | 实改稿、重点复审结果和未决项。单纯偏好不反复改 |
 | 投稿前 | 核对这本期刊的规定和 AI 声明 | 按真实用途给简短文本，列出实际缺项与需作者确认的事项 |
 
-[试跑示例](examples/three-rounds.md) · [审改流程](.agents/skills/run-research-team/references/revision-cycle.md) · [研究评估](research/AGENTS.md) · [版本说明](RELEASE.md)
+[读者 Agent](INSTALL.md#单独调用读者-agent) · [审改流程](.agents/skills/run-research-team/references/revision-cycle.md) · [研究评估](research/AGENTS.md) · [版本说明](RELEASE.md)
 
 局部任务只执行相应步骤。稳定整稿可沿用已有跨模型流程，外送须有对应授权。外审未回、科学意见未核与稿件缺少正式披露分开记录。主编可以结束内部改写，作者保有终审权。
 
@@ -48,7 +49,7 @@
 
 ## 从读者试读开始
 
-第十一位[读者](.agents/skills/run-research-team/references/reader.md)。既有科学审稿、原文独立复核和文献管理继续单独运行。试读意见用[读者记录表](.agents/skills/run-research-team/templates/reader_log.csv)或现有审稿记录保存。读者不预先看主编设定的答案。
+第 11 位成员是[读者 Agent](.agents/skills/cellweft-reader/SKILL.md)。在 Codex 输入 `$cellweft-reader`，在 Claude Code 输入 `/cellweft-reader`，普通对话可上传 `CellWeft-Chat.txt` 后说“只请读者 Agent 试读”。它可以单独试读综述，也可以从首次使用者的角度读项目简介。既有科学审稿、原文独立复核和文献管理继续单独运行。试读意见用[读者记录表](.agents/skills/run-research-team/templates/reader_log.csv)或现有审稿记录保存。读者不预先看主编设定的答案。
 
 - “只请读者看引言和下一节的开头。先复述主问题，再告诉我从哪句话开始需要回读。保留原稿。”
 - “用新读者试读这版正文，检查各子主题的背景够不够，结论是否回答开头的问题。按意见改稿后，再让没看过旧稿的读者复测。”
