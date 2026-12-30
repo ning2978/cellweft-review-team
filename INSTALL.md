@@ -1,6 +1,6 @@
 # 下载后，怎样在自己的 AI 中调用 CellWeft
 
-[首页](README.md) · [下载完整 ZIP](https://github.com/ning2978/cellweft-review-team/archive/refs/heads/main.zip) · [单文件对话版](CellWeft-Chat.txt) · [读者 Agent](#单独调用读者-agent)
+[首页](README.md) · [下载完整 ZIP](https://github.com/ning2978/cellweft-review-team/archive/refs/heads/main.zip) · [单文件对话版](CellWeft-Chat.txt) · [反方 Agent](#单独调用反方-agent) · [读者 Agent](#单独调用读者-agent)
 
 请先阅读 [CellWeft 非商业许可 1.0](LICENSE)。按手头的工具选一行。只有选题也能开始。文字任务无需启动服务器或安装 Python、Node.js。
 
@@ -38,7 +38,7 @@ $run-research-team 我想写关于【方向】的综述。先缩小问题，给�
 
 ### Claude Code
 
-从项目根目录启动 Claude Code，在新会话输入以下命令。仓库中的[项目入口](.claude/skills/run-research-team/SKILL.md)会引导它读取同一套 V5.0 规则。
+从项目根目录启动 Claude Code，在新会话输入以下命令。仓库中的[项目入口](.claude/skills/run-research-team/SKILL.md)会引导它读取同一套 V5.1 规则。
 
 ```text
 /run-research-team 我的方向是【方向】。先缩小到一个可检索的问题，给出检索计划与可能放弃该方向的条件。暂不联网，不写正文。
@@ -68,7 +68,7 @@ $run-research-team 我想写关于【方向】的综述。先缩小问题，给�
 如果没有实际分派独立审稿人，请注明“同一对话自查”。
 ```
 
-单文件包含读者 Agent、项目入口、团队分工、主编裁决、图文核查与复审规则，服务于文字任务。上传规则不会给模型增加检索权限、数据库订阅或并行派工能力。整套项目仍在同一个 ZIP 中。
+单文件包含反方 Agent、选题比选规则、读者 Agent、项目入口、团队分工、主编裁决、图文核查与复审规则，服务于文字任务。上传规则不会给模型增加检索权限、数据库订阅或并行派工能力。整套项目仍在同一个 ZIP 中。
 
 | 这次的任务 | 可另附的文件 |
 | --- | --- |
@@ -76,6 +76,21 @@ $run-research-team 我想写关于【方向】的综述。先缩小问题，给�
 | 写提纲或主文 | [双层提纲](.agents/skills/run-research-team/references/Review_Team_Narrative_Outline_CN.md)、[分节写作](.agents/skills/run-research-team/references/CellWeft_Review_Writing_Playbook_CN.md)、[写作规范](.agents/skills/run-research-team/references/Review_Bot_Writing_Standard_CN.md) |
 | 只读图或只试读 | 单文件已含[读者 Agent](#单独调用读者-agent)。按范围提供清稿或成图，不给历史意见 |
 | 投稿前检查 | [原创性与合规](.agents/skills/run-research-team/references/originality.md)、目标期刊当前的投稿要求和实际使用记录 |
+
+## 单独调用反方 Agent
+
+在干净的新对话中提供题目、目标读者、比较范围和允许使用的材料。先留住自己的排序和判断。只给题名时，反方能提出检索问题，判断是否已经被相近综述覆盖还需要原文。
+
+| 工具 | 第一句怎么发 |
+| --- | --- |
+| Codex | `$cellweft-challenger 逐题给出最强保留理由、足以推翻整题的异议和改判条件。只用我提供的材料。` |
+| Claude Code | `/cellweft-challenger 请核对下面的选题，标出反证在原文的什么位置，缺件单列。先不写稿。` |
+| 普通聊天 | 上传 `CellWeft-Chat.txt`，说“只做反方调研。先说为什么值得写，再说什么证据会让我放弃。等我发题目。” |
+| 能读取目录但没有命令的工具 | 请它只读[反方规则](.agents/skills/cellweft-challenger/SKILL.md)和本轮材料。 |
+
+**想比较原题与备选题**，改用团队入口，发送“让选题决策 Agent 和反方 Agent 分开首评每个题，主编逐条回应。允许本轮不立项。只做比选。” 如需手动分开首评，可在两个新对话分别指定一个角色，只发同一批[中性题卡](quality/selection/README.md)和获准核读的来源。收齐两份意见后再回主对话请主编判断。
+
+同一对话已看过排名或他人意见时标“自审”。先补查某篇全文不表示已经立项。下载过旧版的用户请使用新版目录或重新上传新版单文件。
 
 ## 单独调用读者 Agent
 

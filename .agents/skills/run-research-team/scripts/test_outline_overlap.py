@@ -79,7 +79,16 @@ class ReviewScopeTests(unittest.TestCase):
         self.assertEqual(result["across_reviews"]["direct"], "1/2")
         self.assertEqual(result["across_reviews"]["at_least_partial"], "2/2")
         self.assertEqual(result["assessment"]["状态"], "已评")
-        self.assertEqual(result["assessment"]["建议"], "继续写作")
+        self.assertEqual(result["assessment"]["建议"], "核实整篇新增判断")
+
+    def test_matrix_only_suggests_checks(self):
+        for similarity in ("高", "中", "低"):
+            for gain in ("高", "中", "低"):
+                with self.subTest(similarity=similarity, gain=gain):
+                    report = {**assessment(), "重合程度": similarity, "学术增量": gain}
+                    advice = cli([paper()], marks(), report)["assessment"]
+                    self.assertIn("仅供比选", advice["用途"])
+                    self.assertNotRegex(advice["建议"], "写作|继续|推进|立项|淘汰")
 
     def test_only_auxiliary_gap_is_limited_to_core_comparison(self):
         for status in ("pending", "limited"):

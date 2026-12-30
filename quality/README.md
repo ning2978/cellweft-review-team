@@ -4,6 +4,8 @@
 
 ## 从虚构练习开始
 
+- [选题与反方调研](selection/README.md) 用两道图书馆问题练习分开首评和主编逐题回应，核对待核状态与立项建议。
+
 - [车站的两个分母](pilot/station/links.csv) 把正文、图注、SVG 元素和导出图连起来。16 个计划车次只有 10 个登记了时间，能否用所有计划车次计算准点率？对照[三版插图](pilot/station/history/notes.md)和[模拟回执](pilot/station/review.json)找出误读风险。
 - [图书馆](pilot/library/ledger.json) 练习区分笔数、人数与问卷数。[博物馆](pilot/museum/ledger.json) 区分扫描次数、收听情况与计划中的比较。
 - [文献收集与分层](coverage/README.md) 核对题录和研究口径。[内外审裁决](arbitration/README.md) 核对授权、版本、意见和复审条件。[判断练习](benchmark/README.md) 区分漏报和误报。

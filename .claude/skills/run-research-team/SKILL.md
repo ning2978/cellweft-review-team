@@ -1,6 +1,6 @@
 ---
 name: run-research-team
-description: 调用 CellWeft Review Team V5.0，处理叙述性综述的选题、提纲、写作、文献核验、图表、试读与复审。
+description: 调用 CellWeft Review Team V5.1，处理叙述性综述的选题比选、反方调研、提纲、写作、文献核验、图表、试读与复审。
 disable-model-invocation: true
 ---
 

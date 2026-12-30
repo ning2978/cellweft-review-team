@@ -1,13 +1,13 @@
-# CellWeft Review Team V5.0
+# CellWeft Review Team V5.1
 
 第一次使用请先按[安装与调用指南](INSTALL.md)选择相应工具。
 
-**V5.0**　新任务从 [AGENTS.md](AGENTS.md) 开始。按任务选择[文献分层](quality/coverage/README.md)、[图文联动](quality/README.md)、[意见裁决](quality/arbitration/README.md)和[盲测](quality/benchmark/README.md)。用一句话即可启动，例如“按 V5.0 只审这张图和引图段，保留原稿，告诉我最可能的误读和最小改法。”
+**V5.1**　新任务从 [AGENTS.md](AGENTS.md) 开始。按任务选择[选题比选](quality/selection/README.md)、[文献分层](quality/coverage/README.md)、[图文联动](quality/README.md)、[意见裁决](quality/arbitration/README.md)和[盲测](quality/benchmark/README.md)。用一句话即可启动，例如“按 V5.1 只审这张图和引图段，保留原稿，告诉我最可能的误读和最小改法。”
 
 完整解压并保留隐藏目录。可运行 python -B quality/verify.py 自检。请把个人稿件放在公开仓库外。新任务优先读本轮实稿与台账。
 
 
-在原有 11 个岗位中，由主编（Editor-in-Chief）负责团队内部最终裁决。接到选题、综述写作、审改、外审意见或投稿预审任务时，先读[主编裁决规则](.agents/skills/run-research-team/references/editor-in-chief.md)，再按[岗位分工](.agents/skills/run-research-team/SKILL.md)选择相应步骤。先判断稿件值得保留的观点，再定哪些意见需要行动。作者保有最终决定权。
+团队共有 13 个岗位，由主编（Editor-in-Chief）负责团队内部最终裁决。接到选题、综述写作、审改、外审意见或投稿预审任务时，先读[主编裁决规则](.agents/skills/run-research-team/references/editor-in-chief.md)，再按[岗位分工](.agents/skills/run-research-team/SKILL.md)选择相应步骤。先判断稿件值得保留的观点，再定哪些意见需要行动。作者保有最终决定权。
 
 优先保留有依据的作者观点和能改变读者选择的比较。主编将内外审意见分为必改、建议、可选、待核。必改需有位置、依据、后果和验收条件。允许拒绝固定删改比例、无依据的换题或纯风格要求。关键材料待核时局部收窄，辅助缺件不暂停其他工作。只审不改和限范围委托优先。
 
@@ -15,13 +15,14 @@
 
 | 任务 | 可以直接说 | 本轮得到什么 |
 |---|---|---|
-| 选题 | 评估与已有综述的重合和增量，给我编辑判断 | 继续、调整或换题的原因，最强先例和可能改变判断的证据 |
+| 反方调研 | 只请反方检查这个题，先给最强保留理由，再找可能推翻整篇价值的证据 | 最强异议、原文位置、影响范围、待核项与改判条件 |
+| 选题比选 | 让决策员与反方分别评原题和备选题，由主编回应。允许本轮不立项，先不写稿 | 逐题取舍、补核顺序和立项建议 |
 | 试读 | 以目标读者的身份只看这份引言或项目简介，先说你读出了什么 | 主问题、下一步预期、最早需要回读的原句 |
 | 只审 | 核对这版和外审意见，由主编裁决，保留原稿 | 应保留的观点、必改依据、有取舍价值的建议及待核事项 |
 | 审改 | 按最新版团队继续审改，保留旧版 | 实改稿、重点复审结果和未决项。单纯偏好不反复改 |
 | 投稿前 | 核对这本期刊的规定和 AI 声明 | 按真实用途给简短文本，列出实际缺项与需作者确认的事项 |
 
-[读者 Agent](INSTALL.md#单独调用读者-agent) · [审改流程](.agents/skills/run-research-team/references/revision-cycle.md) · [研究评估](research/AGENTS.md) · [版本说明](RELEASE.md)
+[反方 Agent](INSTALL.md#单独调用反方-agent) · [读者 Agent](INSTALL.md#单独调用读者-agent) · [审改流程](.agents/skills/run-research-team/references/revision-cycle.md) · [研究评估](research/AGENTS.md) · [版本说明](RELEASE.md)
 
 局部任务只执行相应步骤。稳定整稿可沿用已有跨模型流程，外送须有对应授权。外审未回、科学意见未核与稿件缺少正式披露分开记录。主编可以结束内部改写，作者保有终审权。
 
@@ -57,7 +58,7 @@
 
 ## 把同一流程用到自己的项目
 
-- **完整审改**　按 CellWeft V5.0 的 AGENTS.md 启动。确认最新稿与论文范围，核对证据后另存修订稿。请用原异议复审正文和图表，列出尚未解决的问题。
+- **完整审改**　按 CellWeft V5.1 的 AGENTS.md 启动。确认最新稿与论文范围，核对证据后另存修订稿。请用原异议复审正文和图表，列出尚未解决的问题。
 - **只核原文**　把中性问题和原文发给两名独立核验者，收回各自的提取结果后再给稿件原句。无法独立时注明自查。保留原稿。
 - **管理文献**　按本稿的文献清单去重、查收并关联引文和补件。先报告缺口，未经授权不联系他人或传出文件。
 

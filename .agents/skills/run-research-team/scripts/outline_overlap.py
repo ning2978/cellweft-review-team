@@ -10,10 +10,11 @@ COLUMNS = ("review", "unit", "grade", "location", "reason")
 LEDGER = ("review", "scope", "title", "version", "source", "checked", "body",
           "ending", "status", "notes")
 TYPES = ("文献", "范围", "机制", "证据", "应用")
+# Next checks only. Topic selection requires a separate editorial decision.
 ACTION = {
-    "高": {"高": "继续写作", "中": "明确差异后继续", "低": "重新考虑选题"},
-    "中": {"高": "正常推进", "中": "正常推进", "低": "先补实质增量再评"},
-    "低": {"高": "优先推进", "中": "明确读者价值后推进", "低": "检查选题价值"},
+    "高": {"高": "核实整篇新增判断", "中": "定位与先例的实质差别", "低": "检查核心问题是否已答"},
+    "中": {"高": "比较独立证据与替代题", "中": "检验去掉最强章节后的价值", "低": "先补实质增量再评"},
+    "低": {"高": "核对检索范围与证据厚度", "中": "明确读者可作的新判断", "低": "检查选题价值"},
 }
 
 
@@ -176,6 +177,7 @@ def main():
         if args.assessment:
             with args.assessment.open(encoding="utf-8-sig") as assessment:
                 result["assessment"] = assess(result, json.load(assessment))
+            result["assessment"]["用途"] = "仅供比选，立项由主编另行裁决"
             if result["assessment"]["状态"] != "已评":
                 result["fractions_available"] = False
                 if result["assessment"]["状态"] != "核心已评":

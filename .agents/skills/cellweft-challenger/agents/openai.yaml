@@ -1,0 +1,4 @@
+interface:
+  display_name: "CellWeft 反方 Agent"
+  short_description: "逐题核对最强保留理由、可能推翻整题的证据和改判条件"
+  default_prompt: "请用 $cellweft-challenger 只做选题反方调研。逐题给出最强保留理由、最强异议及出处、影响范围和改判条件。未核处标 U，先不写稿。"
