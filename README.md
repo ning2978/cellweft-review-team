@@ -1,4 +1,4 @@
-# CellWeft Review Team V5.1
+# CellWeft Review Team V5.7
 
 **用你自己的 AI 写叙述性综述，从选题、读文献到修改和复审。**
 
@@ -6,7 +6,7 @@
 
 CellWeft 把这些工作分给选题决策员、反方、文献核查员、执笔人、独立读者和审稿人。你可以只请一个角色看一段文字，也可以让团队跟进整篇综述。**没有初稿也能开始。**
 
-**[下载完整 ZIP](https://github.com/ning2978/cellweft-review-team/archive/refs/heads/main.zip) · [安装与调用指南](INSTALL.md) · [反方 Agent](#请反方-agent-检验选题) · [读者 Agent](#请读者-agent-试读)**
+**[下载完整 ZIP](https://github.com/ning2978/cellweft-review-team/archive/refs/heads/main.zip) · [安装与调用指南](INSTALL.md) · [写作质控](#写作质控) · [反方 Agent](#请反方-agent-检验选题) · [读者 Agent](#请读者-agent-试读)**
 
 ## 你写到哪一步了？
 
@@ -20,6 +20,7 @@ CellWeft 把这些工作分给选题决策员、反方、文献核查员、执�
 | 一批论文或题录 | 围绕【问题】给这些文献分组。找出结论不一致的地方，标出还得看哪些全文。 | 按问题整理的文献表、分歧和待核清单 |
 | 文献读过了，提纲还很散 | 用这些材料拟一份中文提纲。每节回答什么问题？前一节为什么要接到下一节？ | 一份给读者看的目录，一份保留论点、出处与缺口的写作底稿 |
 | 已有提纲和原文 | 先试写【章节】。比较研究之间的异同，标出每个关键判断依据的原文位置。 | 一节草稿、对应出处和证据尚不足的句子 |
+| 有一段读起来像文献清单 | 哪几项研究能直接比较？保留有用的句子，标出缺失的条件。只审不改。 | 原句、具体的误读风险和有依据的修改建议 |
 | 第一版初稿 | 先请读者复述主线，再请审稿人检查关键判断。哪些句子需要补证据？先不改稿。 | 读者最先卡住的原句、值得保留的观点和待核实的判断 |
 | 修订稿和上轮意见 | 请按原编号复审，核对正文、摘要和图表是否都改到位了。 | 每条意见的处理结果、仍未解决的问题及其位置 |
 
@@ -28,7 +29,7 @@ CellWeft 把这些工作分给选题决策员、反方、文献核查员、执�
 **用 ChatGPT 或其他聊天工具**　[下载 ZIP](https://github.com/ning2978/cellweft-review-team/archive/refs/heads/main.zip) 并解压，在新对话上传根目录的 [CellWeft-Chat.txt](CellWeft-Chat.txt)。把下面的【方向】换成你的题目，或把第二行换成上表中的任务。
 
 ~~~text
-请按附件中的 CellWeft Review Team V5.1 规则协助我。
+请按附件中的 CellWeft Review Team V5.7 规则协助我。
 我想写关于【方向】的叙述性综述，目前没有初稿。先帮我缩小问题，给出检索式和选文标准。
 请说明实际核对了哪些材料，哪些还需要我提供。
 ~~~
@@ -43,6 +44,21 @@ CellWeft 把这些工作分给选题决策员、反方、文献核查员、执�
 | Claude Code | `/run-research-team` | `/cellweft-challenger` | `/cellweft-reader` |
 
 其他能读本地文件的 AI 可以使用[通用口令](INSTALL.md#能读本地目录的-ai-通用口令)。首次文字任务无需安装 Python 或 Node.js。单文件提供文字协作规则，完整包还包含文献管理、图表与复审工具。检索、读取全文和并行分工取决于你的 AI 及访问权限。
+
+## 写作质控
+
+**润色以后，结论有没有变？** 假设研究只记录了多少人回复短信。把“更多人确认了预约”改成“更多人按时到场”，句子很顺，却换了研究终点。团队会指出这类变化，也会标出值得原样保留的句子。
+
+起草、翻译和审改时默认检查写作质量。只想试一段，可以在团队对话中贴上原文，再加一句。
+
+~~~text
+这段写给刚进入本领域的研究生。请只审不改，找出需要回读的原句，说明读者可能误解什么。
+如果两项研究不能直接比较，请指出缺了哪个条件。读得顺的地方也请保留。
+~~~
+
+已有两个版本时，把对应段落一起给团队，请它核对数值、对照组、引用和推断强度。需要改稿时，说明“另存修订稿，列出关键改动和仍待核实的地方”。
+
+[写作质控手册](quality/writing/CellWeft_Review_Writing_QC_CN.md) · [本地检查与练习](quality/writing/README.md)
 
 ## 请反方 Agent 检验选题
 
@@ -124,6 +140,7 @@ CellWeft 把这些工作分给选题决策员、反方、文献核查员、执�
 
 ```sh
 python -X utf8 -B quality/verify.py
+python -X utf8 -B quality/writing/qc57.py scan quality/writing/examples/draft.txt
 python -X utf8 -B library/test_offline.py
 python -X utf8 -B quality/coverage/screen.py report quality/coverage/demo/screening.csv --plan quality/coverage/demo/plan.json
 python -X utf8 -B research/handoff.py pilot/record.json --brief PD-01

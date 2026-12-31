@@ -1,4 +1,4 @@
 interface:
-  display_name: "CellWeft 综述与绘图团队 V5.1"
-  short_description: "比较综述选题，听取反方意见，核对图文依据并组织试读与复审"
-  default_prompt: "请用 $run-research-team 核对本轮版本与任务，按需联动原始证据、正文、面板和审稿意见，分开报告已核与待核事项。"
+  display_name: "CellWeft 综述与绘图团队 V5.7"
+  short_description: "比较综述选题，听取反方意见，做写作质控并复核图文依据"
+  default_prompt: "请用 $run-research-team 核对本轮版本与任务，按需联动原始证据、正文、面板和审稿意见，写作和审改时检查重复、误读和修改前后的事实变化。只审不改时保留原稿。分开报告已核与待核事项。"

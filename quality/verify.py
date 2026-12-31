@@ -16,7 +16,7 @@ if __name__=='__main__':
     for f in [s+'test_reader_stage.py',s+'test_outline_overlap.py','research/test_handoff.py',
               'quality/coverage/test_coverage.py','quality/benchmark/test_benchmark.py',
               'quality/arbitration/test_arbitration.py','quality/selection/test_selection.py',
-              'quality/test_links.py']:
+              'quality/test_links.py','quality/writing/test_qc57.py']:
         msg=py(f);match=re.search(r'Ran (\d+) test',msg)
         if not match or int(match[1])<1:raise SystemExit('No tests: '+f)
         count+=int(match[1]);print(f,match[1],'OK')

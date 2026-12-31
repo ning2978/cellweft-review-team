@@ -38,7 +38,7 @@ $run-research-team 我想写关于【方向】的综述。先缩小问题，给�
 
 ### Claude Code
 
-从项目根目录启动 Claude Code，在新会话输入以下命令。仓库中的[项目入口](.claude/skills/run-research-team/SKILL.md)会引导它读取同一套 V5.1 规则。
+从项目根目录启动 Claude Code，在新会话输入以下命令。仓库中的[项目入口](.claude/skills/run-research-team/SKILL.md)会引导它读取同一套 V5.7 规则。
 
 ```text
 /run-research-team 我的方向是【方向】。先缩小到一个可检索的问题，给出检索计划与可能放弃该方向的条件。暂不联网，不写正文。
@@ -76,6 +76,12 @@ $run-research-team 我想写关于【方向】的综述。先缩小问题，给�
 | 写提纲或主文 | [双层提纲](.agents/skills/run-research-team/references/Review_Team_Narrative_Outline_CN.md)、[分节写作](.agents/skills/run-research-team/references/CellWeft_Review_Writing_Playbook_CN.md)、[写作规范](.agents/skills/run-research-team/references/Review_Bot_Writing_Standard_CN.md) |
 | 只读图或只试读 | 单文件已含[读者 Agent](#单独调用读者-agent)。按范围提供清稿或成图，不给历史意见 |
 | 投稿前检查 | [原创性与合规](.agents/skills/run-research-team/references/originality.md)、目标期刊当前的投稿要求和实际使用记录 |
+
+## 检查写作质量
+
+用上面的团队命令或单文件对话版，附一小段文字并说明目标读者。可以说“先做写作质控，只审不改。请保留有用的表达，标出可能误读的原话和原因”。需要修订时可要求另存并核对修改前后含义。
+
+普通对话版已内置[质控手册](quality/writing/CellWeft_Review_Writing_QC_CN.md)。只用文字规则无需安装软件。完整包另含[离线检查工具](quality/writing/README.md)，用于定位重复段落和核对已对齐的两段文字。
 
 ## 单独调用反方 Agent
 
